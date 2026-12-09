@@ -1,0 +1,45 @@
+
+
+h1 {
+    color: red;
+    font-style: italic;
+}
+
+
+p {
+    color: pink;
+}
+
+.libertarios {
+    color: purple;
+}
+
+.peronistas {
+    color: lightblue;
+}
+
+.izquierda {
+    color: red;
+}
+
+#Milei {
+    color: yellow;
+}
+
+#Kiciloff {
+    color: green;
+}
+
+#Bregman {
+    color: gold;
+}
+
+.perrito h2 {}
+
+/* Los selectores tienen oculto un sistema de ESPECIFICIDAD */
+
+/* 
+    tag ->          0,0,1
+    class ->        0,1,0
+    id ->           1,0,0
+*/

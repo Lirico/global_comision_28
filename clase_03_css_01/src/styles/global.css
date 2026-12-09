@@ -1,0 +1,27 @@
+
+/* 
+    1. La hoja GLOBAL posee configuracion general de CSS para todo el sitio. 
+    2. Contiene los estilos de aquellos elementos que se repiten en todas
+    las paginas (ejemplo: navbar y footer).    
+*/
+
+
+/****** CONFIGURACION DE CSS ******/
+
+
+/****** NAVIGATION ******/
+nav {
+  background-color: purple;
+}
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+
+
+/****** FOOTER ******/
